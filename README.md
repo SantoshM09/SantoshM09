@@ -86,25 +86,6 @@ I am passionate about developing practical software solutions, building responsi
 
 ---
 
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=SantoshM09&show_icons=true&theme=tokyonight&hide_border=true" />
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SantoshM09&layout=compact&theme=tokyonight&hide_border=true" />
-
-<img width="70%" src="https://streak-stats.demolab.com?user=SantoshM09&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
-## 📈 Contribution Activity
-
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=SantoshM09&theme=tokyo-night&hide_border=true)](https://github.com/SantoshM09)
-
----
 
 ## 🤝 Let's Connect
 
