@@ -189,16 +189,6 @@ A machine learning-based decision-support system designed to recommend irrigatio
 
 ---
 
-## 🐍 Contribution Snake
-
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SantoshM09/SantoshM09/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SantoshM09/SantoshM09/output/github-contribution-grid-snake.svg">
-  <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/SantoshM09/SantoshM09/output/github-contribution-grid-snake.svg">
-</picture>
-
----
 
 ## 🤝 Let's Connect
 
