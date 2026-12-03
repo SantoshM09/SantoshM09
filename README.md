@@ -5,7 +5,8 @@
 
 ### Aspiring Software Developer | AI & ML Student | Data Analytics Enthusiast
 
-![Banner](https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:4834D4,100:6C63FF&height=180&section=header&text=Santosh%20Kumar&fontSize=45&fontColor=ffffff&animation=fadeIn)
+
+![Banner](https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:4834D4,100:6C63FF&height=180&section=header&text=M%20Santosh%20Kumar&fontSize=45&fontColor=ffffff&animation=fadeIn)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mungara-santosh-kumar-18130a32a/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SantoshM09)
