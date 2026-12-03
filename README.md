@@ -1,21 +1,127 @@
-# 💫 About Me:
-👋 Hi, I'm M. Santosh Kumar<br>🎓 I'm a B.Tech student at ACE Engineering College, currently pursuing a degree in Computer Science and Engineering (AI & ML).<br><br>💡 I’m passionate about Artificial Intelligence, Machine Learning, and Web Development. I enjoy building real-world projects that combine intelligent systems with clean and user-friendly interfaces.<br><br>🚀 Currently, I'm working on projects that explore the intersection of AI and web technologies, and I'm always looking to learn and apply new skills.<br><br>🔍 I’m also open to internship opportunities where I can contribute, collaborate, and grow as a developer.<br><br><br>🌐 Connect with Me:<br>🔗 LinkedIn<br>https://www.linkedin.com/in/mungara-santosh-kumar-18130a32a/<br><br>💻 Portfolio <br><br><br>📫 Email: santoshmungara09@gmail.com
 
+<div align="center">
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/mungara-santosh-kumar-18130a32a/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:santoshmungara09@gmail.com) 
+# Hi, I'm M. Santosh Kumar 👋
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Adobe Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-31A8FF.svg?style=for-the-badge&logo=Adobe%20Lightroom&logoColor=white) ![Adobe Lightroom Classic](https://img.shields.io/badge/Adobe%20Lightroom%20Classic-31A8FF.svg?style=for-the-badge&logo=Adobe%20Lightroom%20Classic&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=SantoshM09&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=SantoshM09&theme=tokyonight&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=SantoshM09&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+### Aspiring Software Developer | AI & ML Student | Data Analytics Enthusiast
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=SantoshM09&theme=dracula&no-frame=true&no-bg=true&margin-w=4)
+![Banner](https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:4834D4,100:6C63FF&height=180&section=header&text=Santosh%20Kumar&fontSize=45&fontColor=ffffff&animation=fadeIn)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mungara-santosh-kumar-18130a32a/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SantoshM09)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:santoshmungara09@gmail.com)
+
+![Profile Views](https://komarev.com/ghpvc/?username=SantoshM09&color=blueviolet&style=flat-square)
+
+</div>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=SantoshM09&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 👨‍💻 About Me
+
+I am a final-year B.Tech student specializing in Computer Science and Engineering (Artificial Intelligence & Machine Learning) at ACE Engineering College.
+
+I am passionate about developing practical software solutions, building responsive web applications, and exploring data-driven technologies.
+
+- 🎓 B.Tech CSE (AI & ML) — Batch of 2027
+- 💻 Interested in Full Stack Development and Data Analytics
+- 🌱 Currently improving my skills in Python, Java, SQL and Data Analytics
+- 🚀 Building real-world projects to strengthen my technical expertise
+- 🤝 Open to internships, entry-level opportunities and collaborations
+- 📍 Hyderabad, India
+
+---
+
+## 🛠️ Technical Skills
+
+### Programming Languages
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+### Web Development
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+
+### Databases
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+
+### Tools & Platforms
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+
+---
+
+## 🚀 Featured Projects
+
+| Project | Description | Technologies |
+|---|---|---|
+| FirstSource | Personal scheduling and productivity application with task management, reminders and a planning assistant. | HTML, CSS, JavaScript |
+| [Online Quiz App](https://github.com/SantoshM09/Online-Quiz-App) | Interactive web-based quiz application. | Web Development |
+| [Portfolio](https://github.com/SantoshM09/Portfolio) | Personal portfolio showcasing my skills and projects. | HTML, CSS |
+| [Calculator](https://github.com/SantoshM09/Calculator) | Web-based calculator interface. | HTML, CSS |
+| [Login Page UI](https://github.com/SantoshM09/Login-Page-UI) | Modern login interface design. | HTML, CSS |
+
+[Explore all my repositories →](https://github.com/SantoshM09?tab=repositories)
+
+---
+
+## 📚 Currently Learning
+
+- Data Analytics and Data Visualization
+- Advanced SQL and Database Management
+- Full Stack Web Development
+- Data Structures and Algorithms
+- Mobile Application Development
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=SantoshM09&show_icons=true&theme=tokyonight&hide_border=true" />
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SantoshM09&layout=compact&theme=tokyonight&hide_border=true" />
+
+<img width="70%" src="https://streak-stats.demolab.com?user=SantoshM09&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## 📈 Contribution Activity
+
+[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=SantoshM09&theme=tokyo-night&hide_border=true)](https://github.com/SantoshM09)
+
+---
+
+## 🤝 Let's Connect
+
+I am open to learning opportunities, internships, software development roles, data analytics roles and meaningful project collaborations.
+
+- LinkedIn: [M. Santosh Kumar](https://www.linkedin.com/in/mungara-santosh-kumar-18130a32a/)
+- Email: [santoshmungara09@gmail.com](mailto:santoshmungara09@gmail.com)
+- GitHub: [SantoshM09](https://github.com/SantoshM09)
+
+---
+
+<div align="center">
+
+### Learn. Build. Improve. Repeat.
+
+⭐ Feel free to explore my repositories and connect with me!
+
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:4834D4,100:6C63FF&height=100&section=footer)
+
+</div>
