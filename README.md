@@ -1,7 +1,7 @@
 
 <div align="center">
 
-# Hi, I'm M. Santosh Kumar 👋
+# Hi, I'm M.Santosh Kumar 👋
 
 ### Aspiring Software Developer | AI & ML Student | Data Analytics Enthusiast
 
