@@ -163,22 +163,6 @@ A machine learning-based decision-support system designed to recommend irrigatio
 
 ---
 
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=SantoshM09&theme=tokyonight" alt="GitHub Statistics"/>
-
-<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=SantoshM09&theme=tokyonight" alt="Top Languages"/>
-
-<br/>
-
-<img width="75%" src="https://streak-stats.demolab.com?user=SantoshM09&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
-
-</div>
-
----
-
 ## 📈 Contribution Activity
 
 <div align="center">
